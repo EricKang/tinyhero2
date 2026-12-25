@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 054fd2810b3e8ab4ab3bdfe8a37947bc
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _iceroad_basecolor: {fileID: 2800000, guid: 1d6896a67f3ea164a8b8fc55d7e1d5f2,
+      type: 3}
+  - _iceroad_normal: {fileID: 2800000, guid: 1f105919318d7634ba61a9a1743ea246, type: 3}
+  - _iceroad_roughness: {fileID: 2800000, guid: 754081e36414f69448fca4a58ee4c015,
+      type: 3}
+  - _ZYLT_mask_map: {fileID: 2800000, guid: 76d1c29ada2a51545866df7ad90f6871, type: 3}
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

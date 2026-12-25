@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2f54a0c19ee0e324795e86b924785c5b
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _BaseColor: {fileID: 2800000, guid: a4d1ab79677058e4689056b89a03f2b8, type: 3}
+  - _ZYLT_snow_ground: {fileID: 2800000, guid: 34f3edd643d51d34b8b6efffb9f2e425, type: 3}
+  - _SnowMask: {fileID: 2800000, guid: 76d1c29ada2a51545866df7ad90f6871, type: 3}
+  - _Normal: {fileID: 2800000, guid: 07011bf74e24e2a49b107c28be72cfed, type: 3}
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
