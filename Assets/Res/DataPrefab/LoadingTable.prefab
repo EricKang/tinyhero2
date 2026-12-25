@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &929486153160488067
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 929486153160488069}
+  - component: {fileID: 929486153160488066}
+  m_Layer: 0
+  m_Name: LoadingTable
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &929486153160488069
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 929486153160488067}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 360.24643, y: 641.9429, z: -0.023479808}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &929486153160488066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 929486153160488067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef5712655a996e44e8b52c3fa868771c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  alltableassets:
+  - {fileID: 4900000, guid: cc3b8c40479e2cf468c1ccf498277a5e, type: 3}
+  - {fileID: 4900000, guid: 872d2fe61962ce84cb1ffbda1e0fcf85, type: 3}
+  - {fileID: 4900000, guid: 81cb8ad8daded154e9fdefeb0a811666, type: 3}
+  - {fileID: 4900000, guid: fe5e6c5a2a4129a4c8c00c8caedb15a3, type: 3}
+  - {fileID: 4900000, guid: bf7fdf2323bc4184f9366b442404c0f8, type: 3}
+  - {fileID: 4900000, guid: 26a0bf43ecb22924bb2f0920fe3859ef, type: 3}
+  - {fileID: 4900000, guid: f1d0aa1371f58c147b036ae8b9575649, type: 3}
+  - {fileID: 4900000, guid: 9c4e83bc17262684e933959451a77644, type: 3}
+  - {fileID: 4900000, guid: f8b8aecc870942941ace225e1061cd80, type: 3}
