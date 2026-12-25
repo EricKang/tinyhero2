@@ -1,0 +1,8318 @@
+[
+  {
+    "id": 1,
+    "name": "",
+    "lv": 1,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2070,
+    "num": 31,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 3844
+  },
+  {
+    "id": 2,
+    "name": "",
+    "lv": 2,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2140,
+    "num": 53,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 2728
+  },
+  {
+    "id": 3,
+    "name": "",
+    "lv": 3,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2220,
+    "num": 69,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 1984
+  },
+  {
+    "id": 4,
+    "name": "",
+    "lv": 4,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2310,
+    "num": 81,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 1488
+  },
+  {
+    "id": 5,
+    "name": "",
+    "lv": 5,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2400,
+    "num": 91,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 1240
+  },
+  {
+    "id": 6,
+    "name": "",
+    "lv": 6,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2500,
+    "num": 99,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 992
+  },
+  {
+    "id": 7,
+    "name": "",
+    "lv": 7,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2600,
+    "num": 106,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 868
+  },
+  {
+    "id": 8,
+    "name": "",
+    "lv": 8,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2710,
+    "num": 112,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 744
+  },
+  {
+    "id": 9,
+    "name": "",
+    "lv": 9,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2830,
+    "num": 118,
+    "upgradeReq": [
+      200000,
+      1
+    ],
+    "power": 744
+  },
+  {
+    "id": 10,
+    "name": "",
+    "lv": 10,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 2960,
+    "num": 123,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 620
+  },
+  {
+    "id": 11,
+    "name": "",
+    "lv": 11,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 3100,
+    "num": 128,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 620
+  },
+  {
+    "id": 12,
+    "name": "",
+    "lv": 12,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 3250,
+    "num": 132,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 13,
+    "name": "",
+    "lv": 13,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 3400,
+    "num": 136,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 14,
+    "name": "",
+    "lv": 14,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 3570,
+    "num": 140,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 15,
+    "name": "",
+    "lv": 15,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 3750,
+    "num": 144,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 16,
+    "name": "",
+    "lv": 16,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 3950,
+    "num": 147,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 17,
+    "name": "",
+    "lv": 17,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 4150,
+    "num": 150,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 18,
+    "name": "",
+    "lv": 18,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 4370,
+    "num": 153,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 19,
+    "name": "",
+    "lv": 19,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 4610,
+    "num": 156,
+    "upgradeReq": [
+      200000,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 20,
+    "name": "",
+    "lv": 20,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 4860,
+    "num": 158,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 21,
+    "name": "",
+    "lv": 21,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 5140,
+    "num": 161,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 372
+  },
+  {
+    "id": 22,
+    "name": "",
+    "lv": 22,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 5430,
+    "num": 163,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 23,
+    "name": "",
+    "lv": 23,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 5740,
+    "num": 165,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 24,
+    "name": "",
+    "lv": 24,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 6070,
+    "num": 168,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 372
+  },
+  {
+    "id": 25,
+    "name": "",
+    "lv": 25,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 6420,
+    "num": 170,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 26,
+    "name": "",
+    "lv": 26,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 6800,
+    "num": 172,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 27,
+    "name": "",
+    "lv": 27,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 7210,
+    "num": 174,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 28,
+    "name": "",
+    "lv": 28,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 7640,
+    "num": 176,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 29,
+    "name": "",
+    "lv": 29,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 8110,
+    "num": 177,
+    "upgradeReq": [
+      200000,
+      3
+    ],
+    "power": 124
+  },
+  {
+    "id": 30,
+    "name": "",
+    "lv": 30,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 8610,
+    "num": 179,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 31,
+    "name": "",
+    "lv": 31,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 9140,
+    "num": 181,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 32,
+    "name": "",
+    "lv": 32,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 9710,
+    "num": 183,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 33,
+    "name": "",
+    "lv": 33,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 10320,
+    "num": 184,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 34,
+    "name": "",
+    "lv": 34,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 10970,
+    "num": 186,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 35,
+    "name": "",
+    "lv": 35,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 11670,
+    "num": 187,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 36,
+    "name": "",
+    "lv": 36,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 12420,
+    "num": 189,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 37,
+    "name": "",
+    "lv": 37,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 13220,
+    "num": 190,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 38,
+    "name": "",
+    "lv": 38,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 14070,
+    "num": 192,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 39,
+    "name": "",
+    "lv": 39,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 14990,
+    "num": 193,
+    "upgradeReq": [
+      200000,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 40,
+    "name": "",
+    "lv": 40,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 15970,
+    "num": 194,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 41,
+    "name": "",
+    "lv": 41,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 17020,
+    "num": 196,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 42,
+    "name": "",
+    "lv": 42,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 18140,
+    "num": 197,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 43,
+    "name": "",
+    "lv": 43,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 19340,
+    "num": 198,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 44,
+    "name": "",
+    "lv": 44,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 20620,
+    "num": 199,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 45,
+    "name": "",
+    "lv": 45,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 22000,
+    "num": 201,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 46,
+    "name": "",
+    "lv": 46,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 23470,
+    "num": 202,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 47,
+    "name": "",
+    "lv": 47,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 25040,
+    "num": 203,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 48,
+    "name": "",
+    "lv": 48,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 26720,
+    "num": 204,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 49,
+    "name": "",
+    "lv": 49,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 28520,
+    "num": 205,
+    "upgradeReq": [
+      200000,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 50,
+    "name": "",
+    "lv": 50,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 30450,
+    "num": 206,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 51,
+    "name": "",
+    "lv": 51,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 32510,
+    "num": 207,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 52,
+    "name": "",
+    "lv": 52,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 34720,
+    "num": 208,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 53,
+    "name": "",
+    "lv": 53,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 37080,
+    "num": 209,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 54,
+    "name": "",
+    "lv": 54,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 39610,
+    "num": 210,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 55,
+    "name": "",
+    "lv": 55,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 42310,
+    "num": 211,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 56,
+    "name": "",
+    "lv": 56,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 45200,
+    "num": 212,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 57,
+    "name": "",
+    "lv": 57,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 48300,
+    "num": 213,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 58,
+    "name": "",
+    "lv": 58,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 51610,
+    "num": 214,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 59,
+    "name": "",
+    "lv": 59,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 55150,
+    "num": 215,
+    "upgradeReq": [
+      200000,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 60,
+    "name": "",
+    "lv": 60,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 58940,
+    "num": 216,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 61,
+    "name": "",
+    "lv": 61,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 63000,
+    "num": 217,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 62,
+    "name": "",
+    "lv": 62,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 67340,
+    "num": 218,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 63,
+    "name": "",
+    "lv": 63,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 71980,
+    "num": 218,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 0
+  },
+  {
+    "id": 64,
+    "name": "",
+    "lv": 64,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 76950,
+    "num": 219,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 65,
+    "name": "",
+    "lv": 65,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 82270,
+    "num": 220,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 66,
+    "name": "",
+    "lv": 66,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 87960,
+    "num": 221,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 67,
+    "name": "",
+    "lv": 67,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 94040,
+    "num": 222,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 68,
+    "name": "",
+    "lv": 68,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 100560,
+    "num": 222,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 0
+  },
+  {
+    "id": 69,
+    "name": "",
+    "lv": 69,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 107530,
+    "num": 223,
+    "upgradeReq": [
+      200000,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 70,
+    "name": "",
+    "lv": 70,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 114980,
+    "num": 224,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 71,
+    "name": "",
+    "lv": 71,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 122960,
+    "num": 225,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 72,
+    "name": "",
+    "lv": 72,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 131500,
+    "num": 225,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 73,
+    "name": "",
+    "lv": 73,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 140640,
+    "num": 226,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 74,
+    "name": "",
+    "lv": 74,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 150410,
+    "num": 227,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 75,
+    "name": "",
+    "lv": 75,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 160870,
+    "num": 228,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 76,
+    "name": "",
+    "lv": 76,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 172060,
+    "num": 228,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 77,
+    "name": "",
+    "lv": 77,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 184040,
+    "num": 229,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 78,
+    "name": "",
+    "lv": 78,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 196850,
+    "num": 230,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 79,
+    "name": "",
+    "lv": 79,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 210560,
+    "num": 230,
+    "upgradeReq": [
+      200000,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 80,
+    "name": "",
+    "lv": 80,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 225230,
+    "num": 231,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 81,
+    "name": "",
+    "lv": 81,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 240930,
+    "num": 232,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 82,
+    "name": "",
+    "lv": 82,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 257720,
+    "num": 232,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 83,
+    "name": "",
+    "lv": 83,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 275690,
+    "num": 233,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 84,
+    "name": "",
+    "lv": 84,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 294920,
+    "num": 234,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 85,
+    "name": "",
+    "lv": 85,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 315500,
+    "num": 234,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 86,
+    "name": "",
+    "lv": 86,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 337510,
+    "num": 235,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 87,
+    "name": "",
+    "lv": 87,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 361070,
+    "num": 236,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 88,
+    "name": "",
+    "lv": 88,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 386270,
+    "num": 236,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 89,
+    "name": "",
+    "lv": 89,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 413240,
+    "num": 237,
+    "upgradeReq": [
+      200000,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 90,
+    "name": "",
+    "lv": 90,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 442100,
+    "num": 237,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 91,
+    "name": "",
+    "lv": 91,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 472980,
+    "num": 238,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 92,
+    "name": "",
+    "lv": 92,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 506010,
+    "num": 239,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 93,
+    "name": "",
+    "lv": 93,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 541370,
+    "num": 239,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 94,
+    "name": "",
+    "lv": 94,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 579190,
+    "num": 240,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 95,
+    "name": "",
+    "lv": 95,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 619660,
+    "num": 240,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 96,
+    "name": "",
+    "lv": 96,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 662970,
+    "num": 241,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 97,
+    "name": "",
+    "lv": 97,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 709310,
+    "num": 241,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 98,
+    "name": "",
+    "lv": 98,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 758890,
+    "num": 242,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 99,
+    "name": "",
+    "lv": 99,
+    "pos": 0,
+    "attrs": 1,
+    "reqCount": 811940,
+    "num": 242,
+    "upgradeReq": [
+      200000,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 100,
+    "name": "",
+    "lv": 1,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2070,
+    "num": 31,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 775
+  },
+  {
+    "id": 101,
+    "name": "",
+    "lv": 2,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2140,
+    "num": 53,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 550
+  },
+  {
+    "id": 102,
+    "name": "",
+    "lv": 3,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2220,
+    "num": 69,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 400
+  },
+  {
+    "id": 103,
+    "name": "",
+    "lv": 4,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2310,
+    "num": 81,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 300
+  },
+  {
+    "id": 104,
+    "name": "",
+    "lv": 5,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2400,
+    "num": 91,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 250
+  },
+  {
+    "id": 105,
+    "name": "",
+    "lv": 6,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2500,
+    "num": 99,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 200
+  },
+  {
+    "id": 106,
+    "name": "",
+    "lv": 7,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2600,
+    "num": 106,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 175
+  },
+  {
+    "id": 107,
+    "name": "",
+    "lv": 8,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2710,
+    "num": 112,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 150
+  },
+  {
+    "id": 108,
+    "name": "",
+    "lv": 9,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2830,
+    "num": 118,
+    "upgradeReq": [
+      200001,
+      1
+    ],
+    "power": 150
+  },
+  {
+    "id": 109,
+    "name": "",
+    "lv": 10,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 2960,
+    "num": 123,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 125
+  },
+  {
+    "id": 110,
+    "name": "",
+    "lv": 11,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 3100,
+    "num": 128,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 125
+  },
+  {
+    "id": 111,
+    "name": "",
+    "lv": 12,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 3250,
+    "num": 132,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 100
+  },
+  {
+    "id": 112,
+    "name": "",
+    "lv": 13,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 3400,
+    "num": 136,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 100
+  },
+  {
+    "id": 113,
+    "name": "",
+    "lv": 14,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 3570,
+    "num": 140,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 100
+  },
+  {
+    "id": 114,
+    "name": "",
+    "lv": 15,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 3750,
+    "num": 144,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 100
+  },
+  {
+    "id": 115,
+    "name": "",
+    "lv": 16,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 3950,
+    "num": 147,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 75
+  },
+  {
+    "id": 116,
+    "name": "",
+    "lv": 17,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 4150,
+    "num": 150,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 75
+  },
+  {
+    "id": 117,
+    "name": "",
+    "lv": 18,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 4370,
+    "num": 153,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 75
+  },
+  {
+    "id": 118,
+    "name": "",
+    "lv": 19,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 4610,
+    "num": 156,
+    "upgradeReq": [
+      200001,
+      2
+    ],
+    "power": 75
+  },
+  {
+    "id": 119,
+    "name": "",
+    "lv": 20,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 4860,
+    "num": 158,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 50
+  },
+  {
+    "id": 120,
+    "name": "",
+    "lv": 21,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 5140,
+    "num": 161,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 75
+  },
+  {
+    "id": 121,
+    "name": "",
+    "lv": 22,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 5430,
+    "num": 163,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 50
+  },
+  {
+    "id": 122,
+    "name": "",
+    "lv": 23,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 5740,
+    "num": 165,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 50
+  },
+  {
+    "id": 123,
+    "name": "",
+    "lv": 24,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 6070,
+    "num": 168,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 75
+  },
+  {
+    "id": 124,
+    "name": "",
+    "lv": 25,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 6420,
+    "num": 170,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 50
+  },
+  {
+    "id": 125,
+    "name": "",
+    "lv": 26,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 6800,
+    "num": 172,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 50
+  },
+  {
+    "id": 126,
+    "name": "",
+    "lv": 27,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 7210,
+    "num": 174,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 50
+  },
+  {
+    "id": 127,
+    "name": "",
+    "lv": 28,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 7640,
+    "num": 176,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 50
+  },
+  {
+    "id": 128,
+    "name": "",
+    "lv": 29,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 8110,
+    "num": 177,
+    "upgradeReq": [
+      200001,
+      3
+    ],
+    "power": 25
+  },
+  {
+    "id": 129,
+    "name": "",
+    "lv": 30,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 8610,
+    "num": 179,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 130,
+    "name": "",
+    "lv": 31,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 9140,
+    "num": 181,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 131,
+    "name": "",
+    "lv": 32,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 9710,
+    "num": 183,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 132,
+    "name": "",
+    "lv": 33,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 10320,
+    "num": 184,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 25
+  },
+  {
+    "id": 133,
+    "name": "",
+    "lv": 34,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 10970,
+    "num": 186,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 134,
+    "name": "",
+    "lv": 35,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 11670,
+    "num": 187,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 25
+  },
+  {
+    "id": 135,
+    "name": "",
+    "lv": 36,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 12420,
+    "num": 189,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 136,
+    "name": "",
+    "lv": 37,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 13220,
+    "num": 190,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 25
+  },
+  {
+    "id": 137,
+    "name": "",
+    "lv": 38,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 14070,
+    "num": 192,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 138,
+    "name": "",
+    "lv": 39,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 14990,
+    "num": 193,
+    "upgradeReq": [
+      200001,
+      4
+    ],
+    "power": 25
+  },
+  {
+    "id": 139,
+    "name": "",
+    "lv": 40,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 15970,
+    "num": 194,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 140,
+    "name": "",
+    "lv": 41,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 17020,
+    "num": 196,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 141,
+    "name": "",
+    "lv": 42,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 18140,
+    "num": 197,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 142,
+    "name": "",
+    "lv": 43,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 19340,
+    "num": 198,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 143,
+    "name": "",
+    "lv": 44,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 20620,
+    "num": 199,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 144,
+    "name": "",
+    "lv": 45,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 22000,
+    "num": 201,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 145,
+    "name": "",
+    "lv": 46,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 23470,
+    "num": 202,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 146,
+    "name": "",
+    "lv": 47,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 25040,
+    "num": 203,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 147,
+    "name": "",
+    "lv": 48,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 26720,
+    "num": 204,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 148,
+    "name": "",
+    "lv": 49,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 28520,
+    "num": 205,
+    "upgradeReq": [
+      200001,
+      5
+    ],
+    "power": 25
+  },
+  {
+    "id": 149,
+    "name": "",
+    "lv": 50,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 30450,
+    "num": 206,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 150,
+    "name": "",
+    "lv": 51,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 32510,
+    "num": 207,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 151,
+    "name": "",
+    "lv": 52,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 34720,
+    "num": 208,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 152,
+    "name": "",
+    "lv": 53,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 37080,
+    "num": 209,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 153,
+    "name": "",
+    "lv": 54,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 39610,
+    "num": 210,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 154,
+    "name": "",
+    "lv": 55,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 42310,
+    "num": 211,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 155,
+    "name": "",
+    "lv": 56,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 45200,
+    "num": 212,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 156,
+    "name": "",
+    "lv": 57,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 48300,
+    "num": 213,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 157,
+    "name": "",
+    "lv": 58,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 51610,
+    "num": 214,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 158,
+    "name": "",
+    "lv": 59,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 55150,
+    "num": 215,
+    "upgradeReq": [
+      200001,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 159,
+    "name": "",
+    "lv": 60,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 58940,
+    "num": 216,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 160,
+    "name": "",
+    "lv": 61,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 63000,
+    "num": 217,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 161,
+    "name": "",
+    "lv": 62,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 67340,
+    "num": 218,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 162,
+    "name": "",
+    "lv": 63,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 71980,
+    "num": 218,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 0
+  },
+  {
+    "id": 163,
+    "name": "",
+    "lv": 64,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 76950,
+    "num": 219,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 164,
+    "name": "",
+    "lv": 65,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 82270,
+    "num": 220,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 165,
+    "name": "",
+    "lv": 66,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 87960,
+    "num": 221,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 166,
+    "name": "",
+    "lv": 67,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 94040,
+    "num": 222,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 167,
+    "name": "",
+    "lv": 68,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 100560,
+    "num": 222,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 0
+  },
+  {
+    "id": 168,
+    "name": "",
+    "lv": 69,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 107530,
+    "num": 223,
+    "upgradeReq": [
+      200001,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 169,
+    "name": "",
+    "lv": 70,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 114980,
+    "num": 224,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 170,
+    "name": "",
+    "lv": 71,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 122960,
+    "num": 225,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 171,
+    "name": "",
+    "lv": 72,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 131500,
+    "num": 225,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 172,
+    "name": "",
+    "lv": 73,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 140640,
+    "num": 226,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 173,
+    "name": "",
+    "lv": 74,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 150410,
+    "num": 227,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 174,
+    "name": "",
+    "lv": 75,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 160870,
+    "num": 228,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 175,
+    "name": "",
+    "lv": 76,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 172060,
+    "num": 228,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 176,
+    "name": "",
+    "lv": 77,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 184040,
+    "num": 229,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 177,
+    "name": "",
+    "lv": 78,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 196850,
+    "num": 230,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 178,
+    "name": "",
+    "lv": 79,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 210560,
+    "num": 230,
+    "upgradeReq": [
+      200001,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 179,
+    "name": "",
+    "lv": 80,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 225230,
+    "num": 231,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 180,
+    "name": "",
+    "lv": 81,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 240930,
+    "num": 232,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 181,
+    "name": "",
+    "lv": 82,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 257720,
+    "num": 232,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 182,
+    "name": "",
+    "lv": 83,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 275690,
+    "num": 233,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 183,
+    "name": "",
+    "lv": 84,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 294920,
+    "num": 234,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 184,
+    "name": "",
+    "lv": 85,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 315500,
+    "num": 234,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 185,
+    "name": "",
+    "lv": 86,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 337510,
+    "num": 235,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 186,
+    "name": "",
+    "lv": 87,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 361070,
+    "num": 236,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 187,
+    "name": "",
+    "lv": 88,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 386270,
+    "num": 236,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 188,
+    "name": "",
+    "lv": 89,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 413240,
+    "num": 237,
+    "upgradeReq": [
+      200001,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 189,
+    "name": "",
+    "lv": 90,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 442100,
+    "num": 237,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 190,
+    "name": "",
+    "lv": 91,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 472980,
+    "num": 238,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 191,
+    "name": "",
+    "lv": 92,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 506010,
+    "num": 239,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 192,
+    "name": "",
+    "lv": 93,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 541370,
+    "num": 239,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 193,
+    "name": "",
+    "lv": 94,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 579190,
+    "num": 240,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 194,
+    "name": "",
+    "lv": 95,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 619660,
+    "num": 240,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 195,
+    "name": "",
+    "lv": 96,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 662970,
+    "num": 241,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 196,
+    "name": "",
+    "lv": 97,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 709310,
+    "num": 241,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 197,
+    "name": "",
+    "lv": 98,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 758890,
+    "num": 242,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 198,
+    "name": "",
+    "lv": 99,
+    "pos": 1,
+    "attrs": 3,
+    "reqCount": 811940,
+    "num": 242,
+    "upgradeReq": [
+      200001,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 199,
+    "name": "",
+    "lv": 1,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2070,
+    "num": 31,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 3844
+  },
+  {
+    "id": 200,
+    "name": "",
+    "lv": 2,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2140,
+    "num": 53,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 2728
+  },
+  {
+    "id": 201,
+    "name": "",
+    "lv": 3,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2220,
+    "num": 69,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 1984
+  },
+  {
+    "id": 202,
+    "name": "",
+    "lv": 4,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2310,
+    "num": 81,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 1488
+  },
+  {
+    "id": 203,
+    "name": "",
+    "lv": 5,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2400,
+    "num": 91,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 1240
+  },
+  {
+    "id": 204,
+    "name": "",
+    "lv": 6,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2500,
+    "num": 99,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 992
+  },
+  {
+    "id": 205,
+    "name": "",
+    "lv": 7,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2600,
+    "num": 106,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 868
+  },
+  {
+    "id": 206,
+    "name": "",
+    "lv": 8,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2710,
+    "num": 112,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 744
+  },
+  {
+    "id": 207,
+    "name": "",
+    "lv": 9,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2830,
+    "num": 118,
+    "upgradeReq": [
+      200002,
+      1
+    ],
+    "power": 744
+  },
+  {
+    "id": 208,
+    "name": "",
+    "lv": 10,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 2960,
+    "num": 123,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 620
+  },
+  {
+    "id": 209,
+    "name": "",
+    "lv": 11,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 3100,
+    "num": 128,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 620
+  },
+  {
+    "id": 210,
+    "name": "",
+    "lv": 12,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 3250,
+    "num": 132,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 211,
+    "name": "",
+    "lv": 13,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 3400,
+    "num": 136,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 212,
+    "name": "",
+    "lv": 14,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 3570,
+    "num": 140,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 213,
+    "name": "",
+    "lv": 15,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 3750,
+    "num": 144,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 496
+  },
+  {
+    "id": 214,
+    "name": "",
+    "lv": 16,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 3950,
+    "num": 147,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 215,
+    "name": "",
+    "lv": 17,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 4150,
+    "num": 150,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 216,
+    "name": "",
+    "lv": 18,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 4370,
+    "num": 153,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 217,
+    "name": "",
+    "lv": 19,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 4610,
+    "num": 156,
+    "upgradeReq": [
+      200002,
+      2
+    ],
+    "power": 372
+  },
+  {
+    "id": 218,
+    "name": "",
+    "lv": 20,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 4860,
+    "num": 158,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 219,
+    "name": "",
+    "lv": 21,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 5140,
+    "num": 161,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 372
+  },
+  {
+    "id": 220,
+    "name": "",
+    "lv": 22,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 5430,
+    "num": 163,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 221,
+    "name": "",
+    "lv": 23,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 5740,
+    "num": 165,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 222,
+    "name": "",
+    "lv": 24,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 6070,
+    "num": 168,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 372
+  },
+  {
+    "id": 223,
+    "name": "",
+    "lv": 25,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 6420,
+    "num": 170,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 224,
+    "name": "",
+    "lv": 26,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 6800,
+    "num": 172,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 225,
+    "name": "",
+    "lv": 27,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 7210,
+    "num": 174,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 226,
+    "name": "",
+    "lv": 28,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 7640,
+    "num": 176,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 248
+  },
+  {
+    "id": 227,
+    "name": "",
+    "lv": 29,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 8110,
+    "num": 177,
+    "upgradeReq": [
+      200002,
+      3
+    ],
+    "power": 124
+  },
+  {
+    "id": 228,
+    "name": "",
+    "lv": 30,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 8610,
+    "num": 179,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 229,
+    "name": "",
+    "lv": 31,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 9140,
+    "num": 181,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 230,
+    "name": "",
+    "lv": 32,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 9710,
+    "num": 183,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 231,
+    "name": "",
+    "lv": 33,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 10320,
+    "num": 184,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 232,
+    "name": "",
+    "lv": 34,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 10970,
+    "num": 186,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 233,
+    "name": "",
+    "lv": 35,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 11670,
+    "num": 187,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 234,
+    "name": "",
+    "lv": 36,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 12420,
+    "num": 189,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 235,
+    "name": "",
+    "lv": 37,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 13220,
+    "num": 190,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 236,
+    "name": "",
+    "lv": 38,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 14070,
+    "num": 192,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 237,
+    "name": "",
+    "lv": 39,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 14990,
+    "num": 193,
+    "upgradeReq": [
+      200002,
+      4
+    ],
+    "power": 124
+  },
+  {
+    "id": 238,
+    "name": "",
+    "lv": 40,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 15970,
+    "num": 194,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 239,
+    "name": "",
+    "lv": 41,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 17020,
+    "num": 196,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 240,
+    "name": "",
+    "lv": 42,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 18140,
+    "num": 197,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 241,
+    "name": "",
+    "lv": 43,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 19340,
+    "num": 198,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 242,
+    "name": "",
+    "lv": 44,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 20620,
+    "num": 199,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 243,
+    "name": "",
+    "lv": 45,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 22000,
+    "num": 201,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 244,
+    "name": "",
+    "lv": 46,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 23470,
+    "num": 202,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 245,
+    "name": "",
+    "lv": 47,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 25040,
+    "num": 203,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 246,
+    "name": "",
+    "lv": 48,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 26720,
+    "num": 204,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 247,
+    "name": "",
+    "lv": 49,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 28520,
+    "num": 205,
+    "upgradeReq": [
+      200002,
+      5
+    ],
+    "power": 124
+  },
+  {
+    "id": 248,
+    "name": "",
+    "lv": 50,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 30450,
+    "num": 206,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 249,
+    "name": "",
+    "lv": 51,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 32510,
+    "num": 207,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 250,
+    "name": "",
+    "lv": 52,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 34720,
+    "num": 208,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 251,
+    "name": "",
+    "lv": 53,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 37080,
+    "num": 209,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 252,
+    "name": "",
+    "lv": 54,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 39610,
+    "num": 210,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 253,
+    "name": "",
+    "lv": 55,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 42310,
+    "num": 211,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 254,
+    "name": "",
+    "lv": 56,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 45200,
+    "num": 212,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 255,
+    "name": "",
+    "lv": 57,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 48300,
+    "num": 213,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 256,
+    "name": "",
+    "lv": 58,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 51610,
+    "num": 214,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 257,
+    "name": "",
+    "lv": 59,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 55150,
+    "num": 215,
+    "upgradeReq": [
+      200002,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 258,
+    "name": "",
+    "lv": 60,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 58940,
+    "num": 216,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 259,
+    "name": "",
+    "lv": 61,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 63000,
+    "num": 217,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 260,
+    "name": "",
+    "lv": 62,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 67340,
+    "num": 218,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 261,
+    "name": "",
+    "lv": 63,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 71980,
+    "num": 218,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 0
+  },
+  {
+    "id": 262,
+    "name": "",
+    "lv": 64,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 76950,
+    "num": 219,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 263,
+    "name": "",
+    "lv": 65,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 82270,
+    "num": 220,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 264,
+    "name": "",
+    "lv": 66,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 87960,
+    "num": 221,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 265,
+    "name": "",
+    "lv": 67,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 94040,
+    "num": 222,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 266,
+    "name": "",
+    "lv": 68,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 100560,
+    "num": 222,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 0
+  },
+  {
+    "id": 267,
+    "name": "",
+    "lv": 69,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 107530,
+    "num": 223,
+    "upgradeReq": [
+      200002,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 268,
+    "name": "",
+    "lv": 70,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 114980,
+    "num": 224,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 269,
+    "name": "",
+    "lv": 71,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 122960,
+    "num": 225,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 270,
+    "name": "",
+    "lv": 72,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 131500,
+    "num": 225,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 271,
+    "name": "",
+    "lv": 73,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 140640,
+    "num": 226,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 272,
+    "name": "",
+    "lv": 74,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 150410,
+    "num": 227,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 273,
+    "name": "",
+    "lv": 75,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 160870,
+    "num": 228,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 274,
+    "name": "",
+    "lv": 76,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 172060,
+    "num": 228,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 275,
+    "name": "",
+    "lv": 77,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 184040,
+    "num": 229,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 276,
+    "name": "",
+    "lv": 78,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 196850,
+    "num": 230,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 277,
+    "name": "",
+    "lv": 79,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 210560,
+    "num": 230,
+    "upgradeReq": [
+      200002,
+      8
+    ],
+    "power": 0
+  },
+  {
+    "id": 278,
+    "name": "",
+    "lv": 80,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 225230,
+    "num": 231,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 279,
+    "name": "",
+    "lv": 81,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 240930,
+    "num": 232,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 280,
+    "name": "",
+    "lv": 82,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 257720,
+    "num": 232,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 281,
+    "name": "",
+    "lv": 83,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 275690,
+    "num": 233,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 282,
+    "name": "",
+    "lv": 84,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 294920,
+    "num": 234,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 283,
+    "name": "",
+    "lv": 85,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 315500,
+    "num": 234,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 284,
+    "name": "",
+    "lv": 86,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 337510,
+    "num": 235,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 285,
+    "name": "",
+    "lv": 87,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 361070,
+    "num": 236,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 286,
+    "name": "",
+    "lv": 88,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 386270,
+    "num": 236,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 0
+  },
+  {
+    "id": 287,
+    "name": "",
+    "lv": 89,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 413240,
+    "num": 237,
+    "upgradeReq": [
+      200002,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 288,
+    "name": "",
+    "lv": 90,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 442100,
+    "num": 237,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 289,
+    "name": "",
+    "lv": 91,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 472980,
+    "num": 238,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 290,
+    "name": "",
+    "lv": 92,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 506010,
+    "num": 239,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 291,
+    "name": "",
+    "lv": 93,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 541370,
+    "num": 239,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 292,
+    "name": "",
+    "lv": 94,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 579190,
+    "num": 240,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 293,
+    "name": "",
+    "lv": 95,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 619660,
+    "num": 240,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 294,
+    "name": "",
+    "lv": 96,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 662970,
+    "num": 241,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 295,
+    "name": "",
+    "lv": 97,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 709310,
+    "num": 241,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 296,
+    "name": "",
+    "lv": 98,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 758890,
+    "num": 242,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 297,
+    "name": "",
+    "lv": 99,
+    "pos": 2,
+    "attrs": 1,
+    "reqCount": 811940,
+    "num": 242,
+    "upgradeReq": [
+      200002,
+      10
+    ],
+    "power": 0
+  },
+  {
+    "id": 298,
+    "name": "",
+    "lv": 1,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2070,
+    "num": 5,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 125
+  },
+  {
+    "id": 299,
+    "name": "",
+    "lv": 2,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2140,
+    "num": 46,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 1025
+  },
+  {
+    "id": 300,
+    "name": "",
+    "lv": 3,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2220,
+    "num": 75,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 725
+  },
+  {
+    "id": 301,
+    "name": "",
+    "lv": 4,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2310,
+    "num": 97,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 550
+  },
+  {
+    "id": 302,
+    "name": "",
+    "lv": 5,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2400,
+    "num": 115,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 450
+  },
+  {
+    "id": 303,
+    "name": "",
+    "lv": 6,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2500,
+    "num": 131,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 400
+  },
+  {
+    "id": 304,
+    "name": "",
+    "lv": 7,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2600,
+    "num": 144,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 325
+  },
+  {
+    "id": 305,
+    "name": "",
+    "lv": 8,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2710,
+    "num": 156,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 300
+  },
+  {
+    "id": 306,
+    "name": "",
+    "lv": 9,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2830,
+    "num": 166,
+    "upgradeReq": [
+      200003,
+      1
+    ],
+    "power": 250
+  },
+  {
+    "id": 307,
+    "name": "",
+    "lv": 10,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 2960,
+    "num": 176,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 250
+  },
+  {
+    "id": 308,
+    "name": "",
+    "lv": 11,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 3100,
+    "num": 185,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 225
+  },
+  {
+    "id": 309,
+    "name": "",
+    "lv": 12,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 3250,
+    "num": 193,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 200
+  },
+  {
+    "id": 310,
+    "name": "",
+    "lv": 13,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 3400,
+    "num": 200,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 175
+  },
+  {
+    "id": 311,
+    "name": "",
+    "lv": 14,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 3570,
+    "num": 207,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 175
+  },
+  {
+    "id": 312,
+    "name": "",
+    "lv": 15,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 3750,
+    "num": 213,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 313,
+    "name": "",
+    "lv": 16,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 3950,
+    "num": 219,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 314,
+    "name": "",
+    "lv": 17,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 4150,
+    "num": 225,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 315,
+    "name": "",
+    "lv": 18,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 4370,
+    "num": 230,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 125
+  },
+  {
+    "id": 316,
+    "name": "",
+    "lv": 19,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 4610,
+    "num": 236,
+    "upgradeReq": [
+      200003,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 317,
+    "name": "",
+    "lv": 20,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 4860,
+    "num": 240,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 318,
+    "name": "",
+    "lv": 21,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 5140,
+    "num": 245,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 125
+  },
+  {
+    "id": 319,
+    "name": "",
+    "lv": 22,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 5430,
+    "num": 250,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 125
+  },
+  {
+    "id": 320,
+    "name": "",
+    "lv": 23,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 5740,
+    "num": 254,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 321,
+    "name": "",
+    "lv": 24,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 6070,
+    "num": 258,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 322,
+    "name": "",
+    "lv": 25,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 6420,
+    "num": 262,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 323,
+    "name": "",
+    "lv": 26,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 6800,
+    "num": 266,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 324,
+    "name": "",
+    "lv": 27,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 7210,
+    "num": 269,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 75
+  },
+  {
+    "id": 325,
+    "name": "",
+    "lv": 28,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 7640,
+    "num": 273,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 326,
+    "name": "",
+    "lv": 29,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 8110,
+    "num": 276,
+    "upgradeReq": [
+      200003,
+      3
+    ],
+    "power": 75
+  },
+  {
+    "id": 327,
+    "name": "",
+    "lv": 30,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 8610,
+    "num": 279,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 328,
+    "name": "",
+    "lv": 31,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 9140,
+    "num": 283,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 100
+  },
+  {
+    "id": 329,
+    "name": "",
+    "lv": 32,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 9710,
+    "num": 286,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 330,
+    "name": "",
+    "lv": 33,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 10320,
+    "num": 289,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 331,
+    "name": "",
+    "lv": 34,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 10970,
+    "num": 292,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 332,
+    "name": "",
+    "lv": 35,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 11670,
+    "num": 294,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 333,
+    "name": "",
+    "lv": 36,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 12420,
+    "num": 297,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 334,
+    "name": "",
+    "lv": 37,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 13220,
+    "num": 300,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 335,
+    "name": "",
+    "lv": 38,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 14070,
+    "num": 302,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 336,
+    "name": "",
+    "lv": 39,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 14990,
+    "num": 305,
+    "upgradeReq": [
+      200003,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 337,
+    "name": "",
+    "lv": 40,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 15970,
+    "num": 307,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 338,
+    "name": "",
+    "lv": 41,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 17020,
+    "num": 310,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 75
+  },
+  {
+    "id": 339,
+    "name": "",
+    "lv": 42,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 18140,
+    "num": 312,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 340,
+    "name": "",
+    "lv": 43,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 19340,
+    "num": 314,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 341,
+    "name": "",
+    "lv": 44,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 20620,
+    "num": 317,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 75
+  },
+  {
+    "id": 342,
+    "name": "",
+    "lv": 45,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 22000,
+    "num": 319,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 343,
+    "name": "",
+    "lv": 46,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 23470,
+    "num": 321,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 344,
+    "name": "",
+    "lv": 47,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 25040,
+    "num": 323,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 345,
+    "name": "",
+    "lv": 48,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 26720,
+    "num": 325,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 346,
+    "name": "",
+    "lv": 49,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 28520,
+    "num": 327,
+    "upgradeReq": [
+      200003,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 347,
+    "name": "",
+    "lv": 50,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 30450,
+    "num": 329,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 348,
+    "name": "",
+    "lv": 51,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 32510,
+    "num": 331,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 349,
+    "name": "",
+    "lv": 52,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 34720,
+    "num": 333,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 350,
+    "name": "",
+    "lv": 53,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 37080,
+    "num": 335,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 351,
+    "name": "",
+    "lv": 54,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 39610,
+    "num": 337,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 352,
+    "name": "",
+    "lv": 55,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 42310,
+    "num": 339,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 353,
+    "name": "",
+    "lv": 56,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 45200,
+    "num": 340,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 354,
+    "name": "",
+    "lv": 57,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 48300,
+    "num": 342,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 355,
+    "name": "",
+    "lv": 58,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 51610,
+    "num": 344,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 356,
+    "name": "",
+    "lv": 59,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 55150,
+    "num": 345,
+    "upgradeReq": [
+      200003,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 357,
+    "name": "",
+    "lv": 60,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 58940,
+    "num": 347,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 358,
+    "name": "",
+    "lv": 61,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 63000,
+    "num": 349,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 359,
+    "name": "",
+    "lv": 62,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 67340,
+    "num": 350,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 360,
+    "name": "",
+    "lv": 63,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 71980,
+    "num": 352,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 361,
+    "name": "",
+    "lv": 64,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 76950,
+    "num": 353,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 362,
+    "name": "",
+    "lv": 65,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 82270,
+    "num": 355,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 363,
+    "name": "",
+    "lv": 66,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 87960,
+    "num": 356,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 364,
+    "name": "",
+    "lv": 67,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 94040,
+    "num": 358,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 365,
+    "name": "",
+    "lv": 68,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 100560,
+    "num": 359,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 366,
+    "name": "",
+    "lv": 69,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 107530,
+    "num": 361,
+    "upgradeReq": [
+      200003,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 367,
+    "name": "",
+    "lv": 70,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 114980,
+    "num": 362,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 368,
+    "name": "",
+    "lv": 71,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 122960,
+    "num": 364,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 50
+  },
+  {
+    "id": 369,
+    "name": "",
+    "lv": 72,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 131500,
+    "num": 365,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 370,
+    "name": "",
+    "lv": 73,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 140640,
+    "num": 366,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 371,
+    "name": "",
+    "lv": 74,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 150410,
+    "num": 368,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 50
+  },
+  {
+    "id": 372,
+    "name": "",
+    "lv": 75,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 160870,
+    "num": 369,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 373,
+    "name": "",
+    "lv": 76,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 172060,
+    "num": 370,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 374,
+    "name": "",
+    "lv": 77,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 184040,
+    "num": 372,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 50
+  },
+  {
+    "id": 375,
+    "name": "",
+    "lv": 78,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 196850,
+    "num": 373,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 376,
+    "name": "",
+    "lv": 79,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 210560,
+    "num": 374,
+    "upgradeReq": [
+      200003,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 377,
+    "name": "",
+    "lv": 80,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 225230,
+    "num": 375,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 378,
+    "name": "",
+    "lv": 81,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 240930,
+    "num": 377,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 50
+  },
+  {
+    "id": 379,
+    "name": "",
+    "lv": 82,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 257720,
+    "num": 378,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 380,
+    "name": "",
+    "lv": 83,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 275690,
+    "num": 379,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 381,
+    "name": "",
+    "lv": 84,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 294920,
+    "num": 380,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 382,
+    "name": "",
+    "lv": 85,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 315500,
+    "num": 381,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 383,
+    "name": "",
+    "lv": 86,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 337510,
+    "num": 383,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 50
+  },
+  {
+    "id": 384,
+    "name": "",
+    "lv": 87,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 361070,
+    "num": 384,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 385,
+    "name": "",
+    "lv": 88,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 386270,
+    "num": 385,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 386,
+    "name": "",
+    "lv": 89,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 413240,
+    "num": 386,
+    "upgradeReq": [
+      200003,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 387,
+    "name": "",
+    "lv": 90,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 442100,
+    "num": 387,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 388,
+    "name": "",
+    "lv": 91,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 472980,
+    "num": 388,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 389,
+    "name": "",
+    "lv": 92,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 506010,
+    "num": 389,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 390,
+    "name": "",
+    "lv": 93,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 541370,
+    "num": 390,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 391,
+    "name": "",
+    "lv": 94,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 579190,
+    "num": 391,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 392,
+    "name": "",
+    "lv": 95,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 619660,
+    "num": 392,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 393,
+    "name": "",
+    "lv": 96,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 662970,
+    "num": 393,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 394,
+    "name": "",
+    "lv": 97,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 709310,
+    "num": 395,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 50
+  },
+  {
+    "id": 395,
+    "name": "",
+    "lv": 98,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 758890,
+    "num": 396,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 396,
+    "name": "",
+    "lv": 99,
+    "pos": 3,
+    "attrs": 3,
+    "reqCount": 811940,
+    "num": 397,
+    "upgradeReq": [
+      200003,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 397,
+    "name": "",
+    "lv": 1,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2070,
+    "num": 5,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 620
+  },
+  {
+    "id": 398,
+    "name": "",
+    "lv": 2,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2140,
+    "num": 46,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 5084
+  },
+  {
+    "id": 399,
+    "name": "",
+    "lv": 3,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2220,
+    "num": 75,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 3596
+  },
+  {
+    "id": 400,
+    "name": "",
+    "lv": 4,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2310,
+    "num": 97,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 2728
+  },
+  {
+    "id": 401,
+    "name": "",
+    "lv": 5,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2400,
+    "num": 115,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 2232
+  },
+  {
+    "id": 402,
+    "name": "",
+    "lv": 6,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2500,
+    "num": 131,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 1984
+  },
+  {
+    "id": 403,
+    "name": "",
+    "lv": 7,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2600,
+    "num": 144,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 1612
+  },
+  {
+    "id": 404,
+    "name": "",
+    "lv": 8,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2710,
+    "num": 156,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 1488
+  },
+  {
+    "id": 405,
+    "name": "",
+    "lv": 9,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2830,
+    "num": 166,
+    "upgradeReq": [
+      200004,
+      1
+    ],
+    "power": 1240
+  },
+  {
+    "id": 406,
+    "name": "",
+    "lv": 10,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 2960,
+    "num": 176,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 1240
+  },
+  {
+    "id": 407,
+    "name": "",
+    "lv": 11,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 3100,
+    "num": 185,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 1116
+  },
+  {
+    "id": 408,
+    "name": "",
+    "lv": 12,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 3250,
+    "num": 193,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 992
+  },
+  {
+    "id": 409,
+    "name": "",
+    "lv": 13,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 3400,
+    "num": 200,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 868
+  },
+  {
+    "id": 410,
+    "name": "",
+    "lv": 14,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 3570,
+    "num": 207,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 868
+  },
+  {
+    "id": 411,
+    "name": "",
+    "lv": 15,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 3750,
+    "num": 213,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 744
+  },
+  {
+    "id": 412,
+    "name": "",
+    "lv": 16,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 3950,
+    "num": 219,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 744
+  },
+  {
+    "id": 413,
+    "name": "",
+    "lv": 17,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 4150,
+    "num": 225,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 744
+  },
+  {
+    "id": 414,
+    "name": "",
+    "lv": 18,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 4370,
+    "num": 230,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 620
+  },
+  {
+    "id": 415,
+    "name": "",
+    "lv": 19,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 4610,
+    "num": 236,
+    "upgradeReq": [
+      200004,
+      2
+    ],
+    "power": 744
+  },
+  {
+    "id": 416,
+    "name": "",
+    "lv": 20,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 4860,
+    "num": 240,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 496
+  },
+  {
+    "id": 417,
+    "name": "",
+    "lv": 21,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 5140,
+    "num": 245,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 620
+  },
+  {
+    "id": 418,
+    "name": "",
+    "lv": 22,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 5430,
+    "num": 250,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 620
+  },
+  {
+    "id": 419,
+    "name": "",
+    "lv": 23,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 5740,
+    "num": 254,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 496
+  },
+  {
+    "id": 420,
+    "name": "",
+    "lv": 24,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 6070,
+    "num": 258,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 496
+  },
+  {
+    "id": 421,
+    "name": "",
+    "lv": 25,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 6420,
+    "num": 262,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 496
+  },
+  {
+    "id": 422,
+    "name": "",
+    "lv": 26,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 6800,
+    "num": 266,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 496
+  },
+  {
+    "id": 423,
+    "name": "",
+    "lv": 27,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 7210,
+    "num": 269,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 372
+  },
+  {
+    "id": 424,
+    "name": "",
+    "lv": 28,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 7640,
+    "num": 273,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 496
+  },
+  {
+    "id": 425,
+    "name": "",
+    "lv": 29,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 8110,
+    "num": 276,
+    "upgradeReq": [
+      200004,
+      3
+    ],
+    "power": 372
+  },
+  {
+    "id": 426,
+    "name": "",
+    "lv": 30,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 8610,
+    "num": 279,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 372
+  },
+  {
+    "id": 427,
+    "name": "",
+    "lv": 31,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 9140,
+    "num": 283,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 496
+  },
+  {
+    "id": 428,
+    "name": "",
+    "lv": 32,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 9710,
+    "num": 286,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 372
+  },
+  {
+    "id": 429,
+    "name": "",
+    "lv": 33,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 10320,
+    "num": 289,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 372
+  },
+  {
+    "id": 430,
+    "name": "",
+    "lv": 34,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 10970,
+    "num": 292,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 372
+  },
+  {
+    "id": 431,
+    "name": "",
+    "lv": 35,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 11670,
+    "num": 294,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 432,
+    "name": "",
+    "lv": 36,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 12420,
+    "num": 297,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 372
+  },
+  {
+    "id": 433,
+    "name": "",
+    "lv": 37,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 13220,
+    "num": 300,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 372
+  },
+  {
+    "id": 434,
+    "name": "",
+    "lv": 38,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 14070,
+    "num": 302,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 248
+  },
+  {
+    "id": 435,
+    "name": "",
+    "lv": 39,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 14990,
+    "num": 305,
+    "upgradeReq": [
+      200004,
+      4
+    ],
+    "power": 372
+  },
+  {
+    "id": 436,
+    "name": "",
+    "lv": 40,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 15970,
+    "num": 307,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 437,
+    "name": "",
+    "lv": 41,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 17020,
+    "num": 310,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 372
+  },
+  {
+    "id": 438,
+    "name": "",
+    "lv": 42,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 18140,
+    "num": 312,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 439,
+    "name": "",
+    "lv": 43,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 19340,
+    "num": 314,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 440,
+    "name": "",
+    "lv": 44,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 20620,
+    "num": 317,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 372
+  },
+  {
+    "id": 441,
+    "name": "",
+    "lv": 45,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 22000,
+    "num": 319,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 442,
+    "name": "",
+    "lv": 46,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 23470,
+    "num": 321,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 443,
+    "name": "",
+    "lv": 47,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 25040,
+    "num": 323,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 444,
+    "name": "",
+    "lv": 48,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 26720,
+    "num": 325,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 445,
+    "name": "",
+    "lv": 49,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 28520,
+    "num": 327,
+    "upgradeReq": [
+      200004,
+      5
+    ],
+    "power": 248
+  },
+  {
+    "id": 446,
+    "name": "",
+    "lv": 50,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 30450,
+    "num": 329,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 447,
+    "name": "",
+    "lv": 51,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 32510,
+    "num": 331,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 448,
+    "name": "",
+    "lv": 52,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 34720,
+    "num": 333,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 449,
+    "name": "",
+    "lv": 53,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 37080,
+    "num": 335,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 450,
+    "name": "",
+    "lv": 54,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 39610,
+    "num": 337,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 451,
+    "name": "",
+    "lv": 55,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 42310,
+    "num": 339,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 452,
+    "name": "",
+    "lv": 56,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 45200,
+    "num": 340,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 453,
+    "name": "",
+    "lv": 57,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 48300,
+    "num": 342,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 454,
+    "name": "",
+    "lv": 58,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 51610,
+    "num": 344,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 248
+  },
+  {
+    "id": 455,
+    "name": "",
+    "lv": 59,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 55150,
+    "num": 345,
+    "upgradeReq": [
+      200004,
+      6
+    ],
+    "power": 124
+  },
+  {
+    "id": 456,
+    "name": "",
+    "lv": 60,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 58940,
+    "num": 347,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 248
+  },
+  {
+    "id": 457,
+    "name": "",
+    "lv": 61,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 63000,
+    "num": 349,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 248
+  },
+  {
+    "id": 458,
+    "name": "",
+    "lv": 62,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 67340,
+    "num": 350,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 459,
+    "name": "",
+    "lv": 63,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 71980,
+    "num": 352,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 248
+  },
+  {
+    "id": 460,
+    "name": "",
+    "lv": 64,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 76950,
+    "num": 353,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 461,
+    "name": "",
+    "lv": 65,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 82270,
+    "num": 355,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 248
+  },
+  {
+    "id": 462,
+    "name": "",
+    "lv": 66,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 87960,
+    "num": 356,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 463,
+    "name": "",
+    "lv": 67,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 94040,
+    "num": 358,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 248
+  },
+  {
+    "id": 464,
+    "name": "",
+    "lv": 68,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 100560,
+    "num": 359,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 124
+  },
+  {
+    "id": 465,
+    "name": "",
+    "lv": 69,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 107530,
+    "num": 361,
+    "upgradeReq": [
+      200004,
+      7
+    ],
+    "power": 248
+  },
+  {
+    "id": 466,
+    "name": "",
+    "lv": 70,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 114980,
+    "num": 362,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 467,
+    "name": "",
+    "lv": 71,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 122960,
+    "num": 364,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 248
+  },
+  {
+    "id": 468,
+    "name": "",
+    "lv": 72,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 131500,
+    "num": 365,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 469,
+    "name": "",
+    "lv": 73,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 140640,
+    "num": 366,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 470,
+    "name": "",
+    "lv": 74,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 150410,
+    "num": 368,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 248
+  },
+  {
+    "id": 471,
+    "name": "",
+    "lv": 75,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 160870,
+    "num": 369,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 472,
+    "name": "",
+    "lv": 76,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 172060,
+    "num": 370,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 473,
+    "name": "",
+    "lv": 77,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 184040,
+    "num": 372,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 248
+  },
+  {
+    "id": 474,
+    "name": "",
+    "lv": 78,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 196850,
+    "num": 373,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 475,
+    "name": "",
+    "lv": 79,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 210560,
+    "num": 374,
+    "upgradeReq": [
+      200004,
+      8
+    ],
+    "power": 124
+  },
+  {
+    "id": 476,
+    "name": "",
+    "lv": 80,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 225230,
+    "num": 375,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 477,
+    "name": "",
+    "lv": 81,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 240930,
+    "num": 377,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 248
+  },
+  {
+    "id": 478,
+    "name": "",
+    "lv": 82,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 257720,
+    "num": 378,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 479,
+    "name": "",
+    "lv": 83,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 275690,
+    "num": 379,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 480,
+    "name": "",
+    "lv": 84,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 294920,
+    "num": 380,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 481,
+    "name": "",
+    "lv": 85,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 315500,
+    "num": 381,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 482,
+    "name": "",
+    "lv": 86,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 337510,
+    "num": 383,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 248
+  },
+  {
+    "id": 483,
+    "name": "",
+    "lv": 87,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 361070,
+    "num": 384,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 484,
+    "name": "",
+    "lv": 88,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 386270,
+    "num": 385,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 485,
+    "name": "",
+    "lv": 89,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 413240,
+    "num": 386,
+    "upgradeReq": [
+      200004,
+      9
+    ],
+    "power": 124
+  },
+  {
+    "id": 486,
+    "name": "",
+    "lv": 90,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 442100,
+    "num": 387,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 487,
+    "name": "",
+    "lv": 91,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 472980,
+    "num": 388,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 488,
+    "name": "",
+    "lv": 92,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 506010,
+    "num": 389,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 489,
+    "name": "",
+    "lv": 93,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 541370,
+    "num": 390,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 490,
+    "name": "",
+    "lv": 94,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 579190,
+    "num": 391,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 491,
+    "name": "",
+    "lv": 95,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 619660,
+    "num": 392,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 492,
+    "name": "",
+    "lv": 96,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 662970,
+    "num": 393,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 493,
+    "name": "",
+    "lv": 97,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 709310,
+    "num": 395,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 248
+  },
+  {
+    "id": 494,
+    "name": "",
+    "lv": 98,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 758890,
+    "num": 396,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 495,
+    "name": "",
+    "lv": 99,
+    "pos": 4,
+    "attrs": 1,
+    "reqCount": 811940,
+    "num": 397,
+    "upgradeReq": [
+      200004,
+      10
+    ],
+    "power": 124
+  },
+  {
+    "id": 496,
+    "name": "",
+    "lv": 1,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2070,
+    "num": 5,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 125
+  },
+  {
+    "id": 497,
+    "name": "",
+    "lv": 2,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2140,
+    "num": 46,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 1025
+  },
+  {
+    "id": 498,
+    "name": "",
+    "lv": 3,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2220,
+    "num": 75,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 725
+  },
+  {
+    "id": 499,
+    "name": "",
+    "lv": 4,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2310,
+    "num": 97,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 550
+  },
+  {
+    "id": 500,
+    "name": "",
+    "lv": 5,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2400,
+    "num": 115,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 450
+  },
+  {
+    "id": 501,
+    "name": "",
+    "lv": 6,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2500,
+    "num": 131,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 400
+  },
+  {
+    "id": 502,
+    "name": "",
+    "lv": 7,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2600,
+    "num": 144,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 325
+  },
+  {
+    "id": 503,
+    "name": "",
+    "lv": 8,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2710,
+    "num": 156,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 300
+  },
+  {
+    "id": 504,
+    "name": "",
+    "lv": 9,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2830,
+    "num": 166,
+    "upgradeReq": [
+      200005,
+      1
+    ],
+    "power": 250
+  },
+  {
+    "id": 505,
+    "name": "",
+    "lv": 10,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 2960,
+    "num": 176,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 250
+  },
+  {
+    "id": 506,
+    "name": "",
+    "lv": 11,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 3100,
+    "num": 185,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 225
+  },
+  {
+    "id": 507,
+    "name": "",
+    "lv": 12,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 3250,
+    "num": 193,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 200
+  },
+  {
+    "id": 508,
+    "name": "",
+    "lv": 13,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 3400,
+    "num": 200,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 175
+  },
+  {
+    "id": 509,
+    "name": "",
+    "lv": 14,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 3570,
+    "num": 207,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 175
+  },
+  {
+    "id": 510,
+    "name": "",
+    "lv": 15,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 3750,
+    "num": 213,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 511,
+    "name": "",
+    "lv": 16,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 3950,
+    "num": 219,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 512,
+    "name": "",
+    "lv": 17,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 4150,
+    "num": 225,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 513,
+    "name": "",
+    "lv": 18,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 4370,
+    "num": 230,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 125
+  },
+  {
+    "id": 514,
+    "name": "",
+    "lv": 19,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 4610,
+    "num": 236,
+    "upgradeReq": [
+      200005,
+      2
+    ],
+    "power": 150
+  },
+  {
+    "id": 515,
+    "name": "",
+    "lv": 20,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 4860,
+    "num": 240,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 516,
+    "name": "",
+    "lv": 21,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 5140,
+    "num": 245,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 125
+  },
+  {
+    "id": 517,
+    "name": "",
+    "lv": 22,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 5430,
+    "num": 250,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 125
+  },
+  {
+    "id": 518,
+    "name": "",
+    "lv": 23,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 5740,
+    "num": 254,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 519,
+    "name": "",
+    "lv": 24,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 6070,
+    "num": 258,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 520,
+    "name": "",
+    "lv": 25,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 6420,
+    "num": 262,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 521,
+    "name": "",
+    "lv": 26,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 6800,
+    "num": 266,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 522,
+    "name": "",
+    "lv": 27,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 7210,
+    "num": 269,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 75
+  },
+  {
+    "id": 523,
+    "name": "",
+    "lv": 28,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 7640,
+    "num": 273,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 100
+  },
+  {
+    "id": 524,
+    "name": "",
+    "lv": 29,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 8110,
+    "num": 276,
+    "upgradeReq": [
+      200005,
+      3
+    ],
+    "power": 75
+  },
+  {
+    "id": 525,
+    "name": "",
+    "lv": 30,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 8610,
+    "num": 279,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 526,
+    "name": "",
+    "lv": 31,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 9140,
+    "num": 283,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 100
+  },
+  {
+    "id": 527,
+    "name": "",
+    "lv": 32,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 9710,
+    "num": 286,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 528,
+    "name": "",
+    "lv": 33,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 10320,
+    "num": 289,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 529,
+    "name": "",
+    "lv": 34,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 10970,
+    "num": 292,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 530,
+    "name": "",
+    "lv": 35,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 11670,
+    "num": 294,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 531,
+    "name": "",
+    "lv": 36,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 12420,
+    "num": 297,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 532,
+    "name": "",
+    "lv": 37,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 13220,
+    "num": 300,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 533,
+    "name": "",
+    "lv": 38,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 14070,
+    "num": 302,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 50
+  },
+  {
+    "id": 534,
+    "name": "",
+    "lv": 39,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 14990,
+    "num": 305,
+    "upgradeReq": [
+      200005,
+      4
+    ],
+    "power": 75
+  },
+  {
+    "id": 535,
+    "name": "",
+    "lv": 40,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 15970,
+    "num": 307,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 536,
+    "name": "",
+    "lv": 41,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 17020,
+    "num": 310,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 75
+  },
+  {
+    "id": 537,
+    "name": "",
+    "lv": 42,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 18140,
+    "num": 312,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 538,
+    "name": "",
+    "lv": 43,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 19340,
+    "num": 314,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 539,
+    "name": "",
+    "lv": 44,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 20620,
+    "num": 317,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 75
+  },
+  {
+    "id": 540,
+    "name": "",
+    "lv": 45,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 22000,
+    "num": 319,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 541,
+    "name": "",
+    "lv": 46,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 23470,
+    "num": 321,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 542,
+    "name": "",
+    "lv": 47,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 25040,
+    "num": 323,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 543,
+    "name": "",
+    "lv": 48,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 26720,
+    "num": 325,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 544,
+    "name": "",
+    "lv": 49,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 28520,
+    "num": 327,
+    "upgradeReq": [
+      200005,
+      5
+    ],
+    "power": 50
+  },
+  {
+    "id": 545,
+    "name": "",
+    "lv": 50,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 30450,
+    "num": 329,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 546,
+    "name": "",
+    "lv": 51,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 32510,
+    "num": 331,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 547,
+    "name": "",
+    "lv": 52,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 34720,
+    "num": 333,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 548,
+    "name": "",
+    "lv": 53,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 37080,
+    "num": 335,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 549,
+    "name": "",
+    "lv": 54,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 39610,
+    "num": 337,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 550,
+    "name": "",
+    "lv": 55,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 42310,
+    "num": 339,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 551,
+    "name": "",
+    "lv": 56,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 45200,
+    "num": 340,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 552,
+    "name": "",
+    "lv": 57,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 48300,
+    "num": 342,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 553,
+    "name": "",
+    "lv": 58,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 51610,
+    "num": 344,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 50
+  },
+  {
+    "id": 554,
+    "name": "",
+    "lv": 59,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 55150,
+    "num": 345,
+    "upgradeReq": [
+      200005,
+      6
+    ],
+    "power": 25
+  },
+  {
+    "id": 555,
+    "name": "",
+    "lv": 60,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 58940,
+    "num": 347,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 556,
+    "name": "",
+    "lv": 61,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 63000,
+    "num": 349,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 557,
+    "name": "",
+    "lv": 62,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 67340,
+    "num": 350,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 558,
+    "name": "",
+    "lv": 63,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 71980,
+    "num": 352,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 559,
+    "name": "",
+    "lv": 64,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 76950,
+    "num": 353,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 560,
+    "name": "",
+    "lv": 65,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 82270,
+    "num": 355,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 561,
+    "name": "",
+    "lv": 66,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 87960,
+    "num": 356,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 562,
+    "name": "",
+    "lv": 67,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 94040,
+    "num": 358,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 563,
+    "name": "",
+    "lv": 68,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 100560,
+    "num": 359,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 25
+  },
+  {
+    "id": 564,
+    "name": "",
+    "lv": 69,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 107530,
+    "num": 361,
+    "upgradeReq": [
+      200005,
+      7
+    ],
+    "power": 50
+  },
+  {
+    "id": 565,
+    "name": "",
+    "lv": 70,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 114980,
+    "num": 362,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 566,
+    "name": "",
+    "lv": 71,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 122960,
+    "num": 364,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 50
+  },
+  {
+    "id": 567,
+    "name": "",
+    "lv": 72,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 131500,
+    "num": 365,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 568,
+    "name": "",
+    "lv": 73,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 140640,
+    "num": 366,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 569,
+    "name": "",
+    "lv": 74,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 150410,
+    "num": 368,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 50
+  },
+  {
+    "id": 570,
+    "name": "",
+    "lv": 75,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 160870,
+    "num": 369,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 571,
+    "name": "",
+    "lv": 76,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 172060,
+    "num": 370,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 572,
+    "name": "",
+    "lv": 77,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 184040,
+    "num": 372,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 50
+  },
+  {
+    "id": 573,
+    "name": "",
+    "lv": 78,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 196850,
+    "num": 373,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 574,
+    "name": "",
+    "lv": 79,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 210560,
+    "num": 374,
+    "upgradeReq": [
+      200005,
+      8
+    ],
+    "power": 25
+  },
+  {
+    "id": 575,
+    "name": "",
+    "lv": 80,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 225230,
+    "num": 375,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 576,
+    "name": "",
+    "lv": 81,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 240930,
+    "num": 377,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 50
+  },
+  {
+    "id": 577,
+    "name": "",
+    "lv": 82,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 257720,
+    "num": 378,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 578,
+    "name": "",
+    "lv": 83,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 275690,
+    "num": 379,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 579,
+    "name": "",
+    "lv": 84,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 294920,
+    "num": 380,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 580,
+    "name": "",
+    "lv": 85,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 315500,
+    "num": 381,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 581,
+    "name": "",
+    "lv": 86,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 337510,
+    "num": 383,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 50
+  },
+  {
+    "id": 582,
+    "name": "",
+    "lv": 87,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 361070,
+    "num": 384,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 583,
+    "name": "",
+    "lv": 88,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 386270,
+    "num": 385,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 584,
+    "name": "",
+    "lv": 89,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 413240,
+    "num": 386,
+    "upgradeReq": [
+      200005,
+      9
+    ],
+    "power": 25
+  },
+  {
+    "id": 585,
+    "name": "",
+    "lv": 90,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 442100,
+    "num": 387,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 586,
+    "name": "",
+    "lv": 91,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 472980,
+    "num": 388,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 587,
+    "name": "",
+    "lv": 92,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 506010,
+    "num": 389,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 588,
+    "name": "",
+    "lv": 93,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 541370,
+    "num": 390,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 589,
+    "name": "",
+    "lv": 94,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 579190,
+    "num": 391,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 590,
+    "name": "",
+    "lv": 95,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 619660,
+    "num": 392,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 591,
+    "name": "",
+    "lv": 96,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 662970,
+    "num": 393,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 592,
+    "name": "",
+    "lv": 97,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 709310,
+    "num": 395,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 50
+  },
+  {
+    "id": 593,
+    "name": "",
+    "lv": 98,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 758890,
+    "num": 396,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  },
+  {
+    "id": 594,
+    "name": "",
+    "lv": 99,
+    "pos": 5,
+    "attrs": 3,
+    "reqCount": 811940,
+    "num": 397,
+    "upgradeReq": [
+      200005,
+      10
+    ],
+    "power": 25
+  }
+]

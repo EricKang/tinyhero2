@@ -1,0 +1,332 @@
+[
+  {
+    "id": 1,
+    "name": "雪地1层",
+    "reward": 500,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 1200,
+    "idleChestId": 300001,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300001,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300001,
+        1
+      ]
+    ],
+    "enemyHP": 1484,
+    "bossHP": 22260,
+    "enemyAtk": 37
+  },
+  {
+    "id": 2,
+    "name": "雪地2层",
+    "reward": 600,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 1150,
+    "idleChestId": 300002,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300002,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300002,
+        1
+      ]
+    ],
+    "enemyHP": 1904,
+    "bossHP": 48552,
+    "enemyAtk": 47
+  },
+  {
+    "id": 3,
+    "name": "雪地3层",
+    "reward": 700,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 1100,
+    "idleChestId": 300003,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300003,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300003,
+        1
+      ]
+    ],
+    "enemyHP": 2156,
+    "bossHP": 77616,
+    "enemyAtk": 53
+  },
+  {
+    "id": 4,
+    "name": "雪地4层",
+    "reward": 800,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 1050,
+    "idleChestId": 300004,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300004,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300004,
+        1
+      ]
+    ],
+    "enemyHP": 2336,
+    "bossHP": 108624,
+    "enemyAtk": 58
+  },
+  {
+    "id": 5,
+    "name": "雪地5层",
+    "reward": 900,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 1000,
+    "idleChestId": 300005,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300005,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300005,
+        1
+      ]
+    ],
+    "enemyHP": 2476,
+    "bossHP": 141132,
+    "enemyAtk": 61
+  },
+  {
+    "id": 6,
+    "name": "雪地6层",
+    "reward": 1000,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 950,
+    "idleChestId": 300006,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300006,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300006,
+        1
+      ]
+    ],
+    "enemyHP": 2592,
+    "bossHP": 174960,
+    "enemyAtk": 64
+  },
+  {
+    "id": 7,
+    "name": "雪地7层",
+    "reward": 1100,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 900,
+    "idleChestId": 300007,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300007,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300007,
+        1
+      ]
+    ],
+    "enemyHP": 2692,
+    "bossHP": 209976,
+    "enemyAtk": 67
+  },
+  {
+    "id": 8,
+    "name": "雪地8层",
+    "reward": 1200,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 850,
+    "idleChestId": 300008,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300008,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300008,
+        1
+      ]
+    ],
+    "enemyHP": 2776,
+    "bossHP": 245676,
+    "enemyAtk": 69
+  },
+  {
+    "id": 9,
+    "name": "雪地9层",
+    "reward": 1300,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 800,
+    "idleChestId": 300009,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300009,
+        2
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300009,
+        1
+      ]
+    ],
+    "enemyHP": 2852,
+    "bossHP": 282348,
+    "enemyAtk": 71
+  },
+  {
+    "id": 10,
+    "name": "雪地10层",
+    "reward": 1400,
+    "idleCoin": 2,
+    "idleExp": 4,
+    "idleMaxTime": 86400,
+    "idleChest": 750,
+    "idleChestId": 300009,
+    "stageRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300009,
+        4
+      ]
+    ],
+    "stageCleanUpRewards": [
+      [
+        100001,
+        10000
+      ],
+      [
+        300009,
+        1
+      ]
+    ],
+    "enemyHP": 2920,
+    "bossHP": 319740,
+    "enemyAtk": 73
+  }
+]

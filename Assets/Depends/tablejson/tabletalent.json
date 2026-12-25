@@ -1,0 +1,1154 @@
+[
+  {
+    "id": 1,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 1,
+    "reqCount": 2070,
+    "num": 31,
+    "power": 128
+  },
+  {
+    "id": 2,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 1,
+    "reqCount": 2140,
+    "num": 1,
+    "power": 128
+  },
+  {
+    "id": 3,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 1,
+    "reqCount": 2220,
+    "num": 31,
+    "power": 128
+  },
+  {
+    "id": 4,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 1,
+    "reqCount": 2310,
+    "num": 2,
+    "power": 128
+  },
+  {
+    "id": 5,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 2,
+    "reqCount": 2400,
+    "num": 53,
+    "power": 128
+  },
+  {
+    "id": 6,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 2,
+    "reqCount": 2500,
+    "num": 2,
+    "power": 128
+  },
+  {
+    "id": 7,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 2,
+    "reqCount": 2600,
+    "num": 53,
+    "power": 128
+  },
+  {
+    "id": 8,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 2,
+    "reqCount": 2710,
+    "num": 4,
+    "power": 128
+  },
+  {
+    "id": 9,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 3,
+    "reqCount": 2830,
+    "num": 69,
+    "power": 128
+  },
+  {
+    "id": 10,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 3,
+    "reqCount": 2960,
+    "num": 3,
+    "power": 128
+  },
+  {
+    "id": 11,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 3,
+    "reqCount": 3100,
+    "num": 69,
+    "power": 128
+  },
+  {
+    "id": 12,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 3,
+    "reqCount": 3250,
+    "num": 6,
+    "power": 128
+  },
+  {
+    "id": 13,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 4,
+    "reqCount": 3400,
+    "num": 81,
+    "power": 128
+  },
+  {
+    "id": 14,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 4,
+    "reqCount": 3570,
+    "num": 4,
+    "power": 128
+  },
+  {
+    "id": 15,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 4,
+    "reqCount": 3750,
+    "num": 81,
+    "power": 128
+  },
+  {
+    "id": 16,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 4,
+    "reqCount": 3950,
+    "num": 8,
+    "power": 128
+  },
+  {
+    "id": 17,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 5,
+    "reqCount": 4150,
+    "num": 91,
+    "power": 128
+  },
+  {
+    "id": 18,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 5,
+    "reqCount": 4370,
+    "num": 5,
+    "power": 128
+  },
+  {
+    "id": 19,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 5,
+    "reqCount": 4610,
+    "num": 91,
+    "power": 128
+  },
+  {
+    "id": 20,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 5,
+    "reqCount": 4860,
+    "num": 10,
+    "power": 128
+  },
+  {
+    "id": 21,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 6,
+    "reqCount": 5140,
+    "num": 99,
+    "power": 128
+  },
+  {
+    "id": 22,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 6,
+    "reqCount": 5430,
+    "num": 6,
+    "power": 128
+  },
+  {
+    "id": 23,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 6,
+    "reqCount": 5740,
+    "num": 99,
+    "power": 128
+  },
+  {
+    "id": 24,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 6,
+    "reqCount": 6070,
+    "num": 12,
+    "power": 128
+  },
+  {
+    "id": 25,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 7,
+    "reqCount": 6420,
+    "num": 106,
+    "power": 128
+  },
+  {
+    "id": 26,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 7,
+    "reqCount": 6800,
+    "num": 7,
+    "power": 128
+  },
+  {
+    "id": 27,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 7,
+    "reqCount": 7210,
+    "num": 106,
+    "power": 128
+  },
+  {
+    "id": 28,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 7,
+    "reqCount": 7640,
+    "num": 14,
+    "power": 128
+  },
+  {
+    "id": 29,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 8,
+    "reqCount": 8110,
+    "num": 112,
+    "power": 128
+  },
+  {
+    "id": 30,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 8,
+    "reqCount": 8610,
+    "num": 8,
+    "power": 128
+  },
+  {
+    "id": 31,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 8,
+    "reqCount": 9140,
+    "num": 112,
+    "power": 128
+  },
+  {
+    "id": 32,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 8,
+    "reqCount": 9710,
+    "num": 16,
+    "power": 128
+  },
+  {
+    "id": 33,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 9,
+    "reqCount": 10320,
+    "num": 118,
+    "power": 128
+  },
+  {
+    "id": 34,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 9,
+    "reqCount": 10970,
+    "num": 9,
+    "power": 128
+  },
+  {
+    "id": 35,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 9,
+    "reqCount": 11670,
+    "num": 118,
+    "power": 128
+  },
+  {
+    "id": 36,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 9,
+    "reqCount": 12420,
+    "num": 18,
+    "power": 128
+  },
+  {
+    "id": 37,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 10,
+    "reqCount": 13220,
+    "num": 123,
+    "power": 128
+  },
+  {
+    "id": 38,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 10,
+    "reqCount": 14070,
+    "num": 10,
+    "power": 128
+  },
+  {
+    "id": 39,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 10,
+    "reqCount": 14990,
+    "num": 123,
+    "power": 128
+  },
+  {
+    "id": 40,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 10,
+    "reqCount": 15970,
+    "num": 20,
+    "power": 128
+  },
+  {
+    "id": 41,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 11,
+    "reqCount": 17020,
+    "num": 128,
+    "power": 128
+  },
+  {
+    "id": 42,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 11,
+    "reqCount": 18140,
+    "num": 11,
+    "power": 128
+  },
+  {
+    "id": 43,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 11,
+    "reqCount": 19340,
+    "num": 128,
+    "power": 128
+  },
+  {
+    "id": 44,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 11,
+    "reqCount": 20620,
+    "num": 22,
+    "power": 128
+  },
+  {
+    "id": 45,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 12,
+    "reqCount": 22000,
+    "num": 132,
+    "power": 128
+  },
+  {
+    "id": 46,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 12,
+    "reqCount": 23470,
+    "num": 12,
+    "power": 128
+  },
+  {
+    "id": 47,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 12,
+    "reqCount": 25040,
+    "num": 132,
+    "power": 128
+  },
+  {
+    "id": 48,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 12,
+    "reqCount": 26720,
+    "num": 24,
+    "power": 128
+  },
+  {
+    "id": 49,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 13,
+    "reqCount": 28520,
+    "num": 136,
+    "power": 128
+  },
+  {
+    "id": 50,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 13,
+    "reqCount": 30450,
+    "num": 13,
+    "power": 128
+  },
+  {
+    "id": 51,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 13,
+    "reqCount": 32510,
+    "num": 136,
+    "power": 128
+  },
+  {
+    "id": 52,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 13,
+    "reqCount": 34720,
+    "num": 26,
+    "power": 128
+  },
+  {
+    "id": 53,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 14,
+    "reqCount": 37080,
+    "num": 140,
+    "power": 128
+  },
+  {
+    "id": 54,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 14,
+    "reqCount": 39610,
+    "num": 14,
+    "power": 128
+  },
+  {
+    "id": 55,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 14,
+    "reqCount": 42310,
+    "num": 140,
+    "power": 128
+  },
+  {
+    "id": 56,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 14,
+    "reqCount": 45200,
+    "num": 28,
+    "power": 128
+  },
+  {
+    "id": 57,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 15,
+    "reqCount": 48300,
+    "num": 144,
+    "power": 128
+  },
+  {
+    "id": 58,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 15,
+    "reqCount": 51610,
+    "num": 15,
+    "power": 128
+  },
+  {
+    "id": 59,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 15,
+    "reqCount": 55150,
+    "num": 144,
+    "power": 128
+  },
+  {
+    "id": 60,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 15,
+    "reqCount": 58940,
+    "num": 30,
+    "power": 128
+  },
+  {
+    "id": 61,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 16,
+    "reqCount": 63000,
+    "num": 147,
+    "power": 128
+  },
+  {
+    "id": 62,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 16,
+    "reqCount": 67340,
+    "num": 16,
+    "power": 128
+  },
+  {
+    "id": 63,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 16,
+    "reqCount": 71980,
+    "num": 147,
+    "power": 128
+  },
+  {
+    "id": 64,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 16,
+    "reqCount": 76950,
+    "num": 32,
+    "power": 128
+  },
+  {
+    "id": 65,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 17,
+    "reqCount": 82270,
+    "num": 150,
+    "power": 128
+  },
+  {
+    "id": 66,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 17,
+    "reqCount": 87960,
+    "num": 17,
+    "power": 128
+  },
+  {
+    "id": 67,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 17,
+    "reqCount": 94040,
+    "num": 150,
+    "power": 128
+  },
+  {
+    "id": 68,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 17,
+    "reqCount": 100560,
+    "num": 34,
+    "power": 128
+  },
+  {
+    "id": 69,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 18,
+    "reqCount": 107530,
+    "num": 153,
+    "power": 128
+  },
+  {
+    "id": 70,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 18,
+    "reqCount": 114980,
+    "num": 18,
+    "power": 128
+  },
+  {
+    "id": 71,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 18,
+    "reqCount": 122960,
+    "num": 153,
+    "power": 128
+  },
+  {
+    "id": 72,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 18,
+    "reqCount": 131500,
+    "num": 36,
+    "power": 128
+  },
+  {
+    "id": 73,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 19,
+    "reqCount": 140640,
+    "num": 156,
+    "power": 128
+  },
+  {
+    "id": 74,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 19,
+    "reqCount": 150410,
+    "num": 19,
+    "power": 128
+  },
+  {
+    "id": 75,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 19,
+    "reqCount": 160870,
+    "num": 156,
+    "power": 128
+  },
+  {
+    "id": 76,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 19,
+    "reqCount": 172060,
+    "num": 38,
+    "power": 128
+  },
+  {
+    "id": 77,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 20,
+    "reqCount": 184040,
+    "num": 158,
+    "power": 128
+  },
+  {
+    "id": 78,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 20,
+    "reqCount": 196850,
+    "num": 20,
+    "power": 128
+  },
+  {
+    "id": 79,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 20,
+    "reqCount": 210560,
+    "num": 158,
+    "power": 128
+  },
+  {
+    "id": 80,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 20,
+    "reqCount": 225230,
+    "num": 40,
+    "power": 128
+  },
+  {
+    "id": 81,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 21,
+    "reqCount": 240930,
+    "num": 161,
+    "power": 128
+  },
+  {
+    "id": 82,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 21,
+    "reqCount": 257720,
+    "num": 21,
+    "power": 128
+  },
+  {
+    "id": 83,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 21,
+    "reqCount": 275690,
+    "num": 161,
+    "power": 128
+  },
+  {
+    "id": 84,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 21,
+    "reqCount": 294920,
+    "num": 42,
+    "power": 128
+  },
+  {
+    "id": 85,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 22,
+    "reqCount": 315500,
+    "num": 163,
+    "power": 128
+  },
+  {
+    "id": 86,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 22,
+    "reqCount": 337510,
+    "num": 22,
+    "power": 128
+  },
+  {
+    "id": 87,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 22,
+    "reqCount": 361070,
+    "num": 163,
+    "power": 128
+  },
+  {
+    "id": 88,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 22,
+    "reqCount": 386270,
+    "num": 44,
+    "power": 128
+  },
+  {
+    "id": 89,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 23,
+    "reqCount": 413240,
+    "num": 165,
+    "power": 128
+  },
+  {
+    "id": 90,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 23,
+    "reqCount": 442100,
+    "num": 23,
+    "power": 128
+  },
+  {
+    "id": 91,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 23,
+    "reqCount": 472980,
+    "num": 165,
+    "power": 128
+  },
+  {
+    "id": 92,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 23,
+    "reqCount": 506010,
+    "num": 46,
+    "power": 128
+  },
+  {
+    "id": 93,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 24,
+    "reqCount": 541370,
+    "num": 168,
+    "power": 128
+  },
+  {
+    "id": 94,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 24,
+    "reqCount": 579190,
+    "num": 24,
+    "power": 128
+  },
+  {
+    "id": 95,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 24,
+    "reqCount": 619660,
+    "num": 168,
+    "power": 128
+  },
+  {
+    "id": 96,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 24,
+    "reqCount": 662970,
+    "num": 48,
+    "power": 128
+  },
+  {
+    "id": 97,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 25,
+    "reqCount": 709310,
+    "num": 170,
+    "power": 128
+  },
+  {
+    "id": 98,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 25,
+    "reqCount": 758890,
+    "num": 25,
+    "power": 128
+  },
+  {
+    "id": 99,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 25,
+    "reqCount": 811940,
+    "num": 170,
+    "power": 128
+  },
+  {
+    "id": 100,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 25,
+    "reqCount": 868710,
+    "num": 50,
+    "power": 128
+  },
+  {
+    "id": 101,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 26,
+    "reqCount": 929450,
+    "num": 172,
+    "power": 128
+  },
+  {
+    "id": 102,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 26,
+    "reqCount": 994440,
+    "num": 26,
+    "power": 128
+  },
+  {
+    "id": 103,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 26,
+    "reqCount": 1063980,
+    "num": 172,
+    "power": 128
+  },
+  {
+    "id": 104,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 26,
+    "reqCount": 1138390,
+    "num": 52,
+    "power": 128
+  },
+  {
+    "id": 105,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 27,
+    "reqCount": 1218010,
+    "num": 174,
+    "power": 128
+  },
+  {
+    "id": 106,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 27,
+    "reqCount": 1303200,
+    "num": 27,
+    "power": 128
+  },
+  {
+    "id": 107,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 27,
+    "reqCount": 1394360,
+    "num": 174,
+    "power": 128
+  },
+  {
+    "id": 108,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 27,
+    "reqCount": 1491890,
+    "num": 54,
+    "power": 128
+  },
+  {
+    "id": 109,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 28,
+    "reqCount": 1596260,
+    "num": 176,
+    "power": 128
+  },
+  {
+    "id": 110,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 28,
+    "reqCount": 1707920,
+    "num": 28,
+    "power": 128
+  },
+  {
+    "id": 111,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 28,
+    "reqCount": 1827410,
+    "num": 176,
+    "power": 128
+  },
+  {
+    "id": 112,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 28,
+    "reqCount": 1955260,
+    "num": 56,
+    "power": 128
+  },
+  {
+    "id": 113,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 29,
+    "reqCount": 2092060,
+    "num": 177,
+    "power": 128
+  },
+  {
+    "id": 114,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 29,
+    "reqCount": 2238430,
+    "num": 29,
+    "power": 128
+  },
+  {
+    "id": 115,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 29,
+    "reqCount": 2395050,
+    "num": 177,
+    "power": 128
+  },
+  {
+    "id": 116,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 29,
+    "reqCount": 2562640,
+    "num": 58,
+    "power": 128
+  },
+  {
+    "id": 117,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 30,
+    "reqCount": 2741950,
+    "num": 179,
+    "power": 128
+  },
+  {
+    "id": 118,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 30,
+    "reqCount": 2933820,
+    "num": 30,
+    "power": 128
+  },
+  {
+    "id": 119,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 30,
+    "reqCount": 3139110,
+    "num": 179,
+    "power": 128
+  },
+  {
+    "id": 120,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 30,
+    "reqCount": 3358780,
+    "num": 60,
+    "power": 128
+  },
+  {
+    "id": 121,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 31,
+    "reqCount": 3593830,
+    "num": 181,
+    "power": 128
+  },
+  {
+    "id": 122,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 31,
+    "reqCount": 3845330,
+    "num": 31,
+    "power": 128
+  },
+  {
+    "id": 123,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 31,
+    "reqCount": 4114430,
+    "num": 181,
+    "power": 128
+  },
+  {
+    "id": 124,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 31,
+    "reqCount": 4402370,
+    "num": 62,
+    "power": 128
+  },
+  {
+    "id": 125,
+    "name": "加攻击力",
+    "attrs": 1,
+    "lv": 32,
+    "reqCount": 4710470,
+    "num": 183,
+    "power": 128
+  },
+  {
+    "id": 126,
+    "name": "加防御力",
+    "attrs": 2,
+    "lv": 32,
+    "reqCount": 5040130,
+    "num": 32,
+    "power": 128
+  },
+  {
+    "id": 127,
+    "name": "加血",
+    "attrs": 3,
+    "lv": 32,
+    "reqCount": 5392870,
+    "num": 183,
+    "power": 128
+  },
+  {
+    "id": 128,
+    "name": "血量回复",
+    "attrs": 4,
+    "lv": 32,
+    "reqCount": 5770300,
+    "num": 64,
+    "power": 128
+  }
+]

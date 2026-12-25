@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "lv": 1,
+    "RequiredExperience": 0
+  },
+  {
+    "id": 2,
+    "lv": 2,
+    "RequiredExperience": 55451
+  },
+  {
+    "id": 3,
+    "lv": 3,
+    "RequiredExperience": 87888
+  },
+  {
+    "id": 4,
+    "lv": 4,
+    "RequiredExperience": 110903
+  },
+  {
+    "id": 5,
+    "lv": 5,
+    "RequiredExperience": 128755
+  },
+  {
+    "id": 6,
+    "lv": 6,
+    "RequiredExperience": 143340
+  },
+  {
+    "id": 7,
+    "lv": 7,
+    "RequiredExperience": 155672
+  },
+  {
+    "id": 8,
+    "lv": 8,
+    "RequiredExperience": 166355
+  },
+  {
+    "id": 9,
+    "lv": 9,
+    "RequiredExperience": 175777
+  },
+  {
+    "id": 10,
+    "lv": 10,
+    "RequiredExperience": 184206
+  },
+  {
+    "id": 11,
+    "lv": 11,
+    "RequiredExperience": 191831
+  },
+  {
+    "id": 12,
+    "lv": 12,
+    "RequiredExperience": 198792
+  },
+  {
+    "id": 13,
+    "lv": 13,
+    "RequiredExperience": 205195
+  },
+  {
+    "id": 14,
+    "lv": 14,
+    "RequiredExperience": 211124
+  },
+  {
+    "id": 15,
+    "lv": 15,
+    "RequiredExperience": 216644
+  },
+  {
+    "id": 16,
+    "lv": 16,
+    "RequiredExperience": 221807
+  },
+  {
+    "id": 17,
+    "lv": 17,
+    "RequiredExperience": 226657
+  },
+  {
+    "id": 18,
+    "lv": 18,
+    "RequiredExperience": 231229
+  },
+  {
+    "id": 19,
+    "lv": 19,
+    "RequiredExperience": 235555
+  },
+  {
+    "id": 20,
+    "lv": 20,
+    "RequiredExperience": 239658
+  },
+  {
+    "id": 21,
+    "lv": 21,
+    "RequiredExperience": 243561
+  },
+  {
+    "id": 22,
+    "lv": 22,
+    "RequiredExperience": 247283
+  },
+  {
+    "id": 23,
+    "lv": 23,
+    "RequiredExperience": 250839
+  },
+  {
+    "id": 24,
+    "lv": 24,
+    "RequiredExperience": 254244
+  },
+  {
+    "id": 25,
+    "lv": 25,
+    "RequiredExperience": 257510
+  },
+  {
+    "id": 26,
+    "lv": 26,
+    "RequiredExperience": 260647
+  },
+  {
+    "id": 27,
+    "lv": 27,
+    "RequiredExperience": 263666
+  },
+  {
+    "id": 28,
+    "lv": 28,
+    "RequiredExperience": 266576
+  },
+  {
+    "id": 29,
+    "lv": 29,
+    "RequiredExperience": 269383
+  },
+  {
+    "id": 30,
+    "lv": 30,
+    "RequiredExperience": 272095
+  },
+  {
+    "id": 31,
+    "lv": 31,
+    "RequiredExperience": 274718
+  },
+  {
+    "id": 32,
+    "lv": 32,
+    "RequiredExperience": 277258
+  },
+  {
+    "id": 33,
+    "lv": 33,
+    "RequiredExperience": 279720
+  },
+  {
+    "id": 34,
+    "lv": 34,
+    "RequiredExperience": 282108
+  },
+  {
+    "id": 35,
+    "lv": 35,
+    "RequiredExperience": 284427
+  },
+  {
+    "id": 36,
+    "lv": 36,
+    "RequiredExperience": 286681
+  },
+  {
+    "id": 37,
+    "lv": 37,
+    "RequiredExperience": 288873
+  },
+  {
+    "id": 38,
+    "lv": 38,
+    "RequiredExperience": 291006
+  },
+  {
+    "id": 39,
+    "lv": 39,
+    "RequiredExperience": 293084
+  },
+  {
+    "id": 40,
+    "lv": 40,
+    "RequiredExperience": 295110
+  },
+  {
+    "id": 41,
+    "lv": 41,
+    "RequiredExperience": 297085
+  },
+  {
+    "id": 42,
+    "lv": 42,
+    "RequiredExperience": 299013
+  },
+  {
+    "id": 43,
+    "lv": 43,
+    "RequiredExperience": 300896
+  },
+  {
+    "id": 44,
+    "lv": 44,
+    "RequiredExperience": 302735
+  },
+  {
+    "id": 45,
+    "lv": 45,
+    "RequiredExperience": 304532
+  },
+  {
+    "id": 46,
+    "lv": 46,
+    "RequiredExperience": 306291
+  },
+  {
+    "id": 47,
+    "lv": 47,
+    "RequiredExperience": 308011
+  },
+  {
+    "id": 48,
+    "lv": 48,
+    "RequiredExperience": 309696
+  },
+  {
+    "id": 49,
+    "lv": 49,
+    "RequiredExperience": 311345
+  },
+  {
+    "id": 50,
+    "lv": 50,
+    "RequiredExperience": 312961
+  },
+  {
+    "id": 51,
+    "lv": 51,
+    "RequiredExperience": 314546
+  },
+  {
+    "id": 52,
+    "lv": 52,
+    "RequiredExperience": 316099
+  },
+  {
+    "id": 53,
+    "lv": 53,
+    "RequiredExperience": 317623
+  },
+  {
+    "id": 54,
+    "lv": 54,
+    "RequiredExperience": 319118
+  },
+  {
+    "id": 55,
+    "lv": 55,
+    "RequiredExperience": 320586
+  },
+  {
+    "id": 56,
+    "lv": 56,
+    "RequiredExperience": 322028
+  },
+  {
+    "id": 57,
+    "lv": 57,
+    "RequiredExperience": 323444
+  },
+  {
+    "id": 58,
+    "lv": 58,
+    "RequiredExperience": 324835
+  },
+  {
+    "id": 59,
+    "lv": 59,
+    "RequiredExperience": 326202
+  },
+  {
+    "id": 60,
+    "lv": 60,
+    "RequiredExperience": 327547
+  },
+  {
+    "id": 61,
+    "lv": 61,
+    "RequiredExperience": 328869
+  },
+  {
+    "id": 62,
+    "lv": 62,
+    "RequiredExperience": 330170
+  },
+  {
+    "id": 63,
+    "lv": 63,
+    "RequiredExperience": 331450
+  },
+  {
+    "id": 64,
+    "lv": 64,
+    "RequiredExperience": 332710
+  },
+  {
+    "id": 65,
+    "lv": 65,
+    "RequiredExperience": 333950
+  },
+  {
+    "id": 66,
+    "lv": 66,
+    "RequiredExperience": 335172
+  },
+  {
+    "id": 67,
+    "lv": 67,
+    "RequiredExperience": 336375
+  },
+  {
+    "id": 68,
+    "lv": 68,
+    "RequiredExperience": 337560
+  },
+  {
+    "id": 69,
+    "lv": 69,
+    "RequiredExperience": 338728
+  },
+  {
+    "id": 70,
+    "lv": 70,
+    "RequiredExperience": 339879
+  },
+  {
+    "id": 71,
+    "lv": 71,
+    "RequiredExperience": 341014
+  },
+  {
+    "id": 72,
+    "lv": 72,
+    "RequiredExperience": 342133
+  },
+  {
+    "id": 73,
+    "lv": 73,
+    "RequiredExperience": 343236
+  },
+  {
+    "id": 74,
+    "lv": 74,
+    "RequiredExperience": 344325
+  },
+  {
+    "id": 75,
+    "lv": 75,
+    "RequiredExperience": 345399
+  },
+  {
+    "id": 76,
+    "lv": 76,
+    "RequiredExperience": 346458
+  },
+  {
+    "id": 77,
+    "lv": 77,
+    "RequiredExperience": 347504
+  },
+  {
+    "id": 78,
+    "lv": 78,
+    "RequiredExperience": 348536
+  },
+  {
+    "id": 79,
+    "lv": 79,
+    "RequiredExperience": 349555
+  },
+  {
+    "id": 80,
+    "lv": 80,
+    "RequiredExperience": 350562
+  },
+  {
+    "id": 81,
+    "lv": 81,
+    "RequiredExperience": 351555
+  },
+  {
+    "id": 82,
+    "lv": 82,
+    "RequiredExperience": 352537
+  },
+  {
+    "id": 83,
+    "lv": 83,
+    "RequiredExperience": 353507
+  },
+  {
+    "id": 84,
+    "lv": 84,
+    "RequiredExperience": 354465
+  },
+  {
+    "id": 85,
+    "lv": 85,
+    "RequiredExperience": 355412
+  },
+  {
+    "id": 86,
+    "lv": 86,
+    "RequiredExperience": 356347
+  },
+  {
+    "id": 87,
+    "lv": 87,
+    "RequiredExperience": 357272
+  },
+  {
+    "id": 88,
+    "lv": 88,
+    "RequiredExperience": 358186
+  },
+  {
+    "id": 89,
+    "lv": 89,
+    "RequiredExperience": 359090
+  },
+  {
+    "id": 90,
+    "lv": 90,
+    "RequiredExperience": 359984
+  },
+  {
+    "id": 91,
+    "lv": 91,
+    "RequiredExperience": 360868
+  },
+  {
+    "id": 92,
+    "lv": 92,
+    "RequiredExperience": 361743
+  },
+  {
+    "id": 93,
+    "lv": 93,
+    "RequiredExperience": 362607
+  },
+  {
+    "id": 94,
+    "lv": 94,
+    "RequiredExperience": 363463
+  },
+  {
+    "id": 95,
+    "lv": 95,
+    "RequiredExperience": 364310
+  },
+  {
+    "id": 96,
+    "lv": 96,
+    "RequiredExperience": 365147
+  },
+  {
+    "id": 97,
+    "lv": 97,
+    "RequiredExperience": 365976
+  },
+  {
+    "id": 98,
+    "lv": 98,
+    "RequiredExperience": 366797
+  },
+  {
+    "id": 99,
+    "lv": 99,
+    "RequiredExperience": 367609
+  },
+  {
+    "id": 100,
+    "lv": 100,
+    "RequiredExperience": 368413
+  }
+]
