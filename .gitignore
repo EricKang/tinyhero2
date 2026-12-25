@@ -1,0 +1,59 @@
+# Unity generated caches / build outputs
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Gg]raphs/
+/[Dd]erivedDataCache/
+
+# Unity generated project files
+*.csproj
+*.sln
+*.unityproj
+*.booproj
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.user
+*.userprefs
+*.suo
+*.tmp
+*.log
+
+# Build artifacts (do not commit)
+*.apk
+*.apkb
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.zip
+*.7z
+/Bundles/
+/WebGL/
+/tt-minigame/
+/game.apkb
+/小小英雄肉鸽_BurstDebugInformation_DoNotShip/
+
+# IDE / VCS / local tooling
+/.vs/
+/.vscode/
+/.svn/
+/.workbuddy/
+/heu_session.txt
+/heu_settings.ini
+/ks/
+/log/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini

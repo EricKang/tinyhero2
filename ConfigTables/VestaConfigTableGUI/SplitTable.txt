@@ -1,0 +1,6 @@
+tablecharactercardtreenodedata characterCardId
+tablecharactercardleveldata characterCardId
+tablerestaurantfoodlevel foodId
+tablerestaurantfoodstar foodId
+tablecharactercardbreakthrough characterCardId
+tablerestaurantcharacterskill skillId

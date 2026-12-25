@@ -1,0 +1,11 @@
+<root>
+
+	<topmodule name="com.h7culture.market.tables"/>
+
+	<patch name="cn"/>
+
+	<group name="c" default="1"/> client
+	<group name="s" default="1"/> server
+
+	<service name="server" manager="Tables" group="s"/>
+</root>

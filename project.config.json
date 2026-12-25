@@ -1,0 +1,23 @@
+{
+    "appid": "ttbcd1ca6c22b519ec07",
+    "projectname": "小小英雄肉鸽",
+    "unity": {
+        "build": {
+            "webgl": "D:\\UnityProjects\\Maifeng3rdPerson\\tt-minigame\\webgl_package-20260615_001334.zip",
+            "native": {
+                "il2cpp": "",
+                "apk": "",
+                "fullApk": ""
+            },
+            "instantGame": ""
+        },
+        "publishType": "2",
+        "starkSdkVersion": "Without StarkSDK",
+        "unityToolsVersion": null,
+        "unityEngineVersion": "2021.3.26f1c1",
+        "arch": "both"
+    },
+    "setting": {
+        "urlCheck": true
+    }
+}
